@@ -16,3 +16,7 @@ The Show File - a cited field guide to how an electronic music show gets made. S
 Photos are hotlinked from Flickr and PxHere under their CC licenses, credited in place; if a host is down the page shows a credit card instead.
 
 made with <3 in boston
+
+## Finding things
+
+After any build or edit, run `python3 src/findable.py` from the repo root. It reads `src/find.json` (page titles, front-page doors, heading wording, search words, links to other guides), updates the pages and writes `finds.json`. Safe to run twice.
