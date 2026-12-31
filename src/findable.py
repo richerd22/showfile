@@ -74,6 +74,6 @@ if os.path.exists('llms.txt'):
     if ln not in l: wr('llms.txt',l.rstrip('\n')+'\n\n## Search data\n'+ln+'\n')
 print(D['name'],n,len(finds),'passages',os.path.getsize('finds.json')//1000,'KB')
 
-# always last: no return arrow without somewhere to return to
+# always last
 if __name__ == "__main__":
-    import tidy; tidy.main()
+    import polish; polish.main()

@@ -1,0 +1,38 @@
+{
+ "Up to four players feed a DJ mixer. The mixer sends a master output to front of house, a booth output to the booth monitors, a headphone cue, and a record output, with an effects unit on a send and return loop.": [
+  1.2,
+  605
+ ],
+ "Side view: a laser on stage sends beams above the audience by default, above a separation line set by the show's approval conditions. Scanning into the audience needs specific approval in the US or a risk assessment in the UK and Europe.": [
+  1,
+  726
+ ],
+ "Where a 100 dollar ticket goes, per NITO estimate: over 20 dollars in ticketing fees, about 30 for production and venue staff, about 7 to promoter and venue, about 33 to the artist touring costs, and about 8 kept by the artist.": [
+  1.4,
+  0
+ ],
+ "Four players and a mixer connect to one Ethernet switch. A laptop running rekordbox and a bridge device also connect; the bridge passes beat and track data on to the lighting console and video server.": [
+  1.1,
+  660
+ ],
+ "A lighting console sends universes over Ethernet through a switch to a node, which converts them to DMX on XLR-5 cable. Fixtures are daisy-chained, each at its own start address, ending in a terminator.": [
+  1,
+  764
+ ],
+ "An illustrative show day: load-in, rigging and power, lighting focus and video mapping, line check, soundcheck, doors, sets and changeovers, curfew, then load-out.": [
+  1.1,
+  660
+ ],
+ "Six eras from acoustic rooms to built shows: before electricity, recording, amplification, electronic instruments, playback as performance, and the production era.": [
+  1,
+  726
+ ],
+ "The DJ mixer's master output goes to the front of house console or straight to the system processor, which applies EQ, delay and limiting, then to amplifiers driving line array tops and subwoofers. A separate booth output feeds the booth monitors.": [
+  1,
+  726
+ ],
+ "A media server sends video to an LED processor, which maps it and sends it over fibre or Ethernet cable to receiving cards in each panel of the wall. Cameras feed the media server for live image magnification.": [
+  1,
+  764
+ ]
+}

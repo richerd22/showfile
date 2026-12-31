@@ -1,0 +1,5 @@
+/* readable text: 4.5 to 1 or better */
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .file{color:#81650b}}:root[data-theme="light"] .file{color:#81650b}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .kicker{color:#8b6c0c}}:root[data-theme="light"] .kicker{color:#8b6c0c}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) :is(.px-note,.px-note a){color:#6c6a65;opacity:1}}:root[data-theme="light"] :is(.px-note,.px-note a){color:#6c6a65;opacity:1}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(.px-note,.px-note a){color:#807e78;opacity:1}}:root[data-theme="dark"] :is(.px-note,.px-note a){color:#807e78;opacity:1}
